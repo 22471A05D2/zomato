@@ -1,0 +1,34 @@
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1400px;
+    }
+}
+
+.coco {
+    width: 70px;
+    height:50px;
+    
+}
+
+.nav-item {
+    font-weight: bold;
+    color: black
+}
+
+.nav-item,
+.nav-link {
+    font-size: 18px;
+    color: black;
+}
+
+
+.has-search .form-control {
+    padding-left: 2.375rem;
+}
+.a{
+    border-color: rgba(14, 15, 14, 0.897);
+    color:blue;
+}
+nav{
+    background: #000;
+}

@@ -1,0 +1,23 @@
+h1{
+   color:red;
+   font-size: 70px;
+   padding-left: 50px;
+   font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   
+}
+.m{
+    float:left;
+    padding-left: 500px;
+    
+    
+}
+.s{
+    font-size: 100px;
+
+}
+h2{
+    color:rgb(56, 61, 219);
+}
+p{
+    font-size: 50px;
+}
